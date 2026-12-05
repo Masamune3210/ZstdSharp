@@ -49,7 +49,7 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
     <PackageReference Include="InlineMethod.Fody" Version="0.8.4" PrivateAssets="all" />
-    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="8.0.0" PrivateAssets="All" />
+    <!-- SourceLink is provided by the .NET SDK (8+); net11.0 already requires a modern SDK. -->
   </ItemGroup>
 
 </Project>
